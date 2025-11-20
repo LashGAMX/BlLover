@@ -32,12 +32,24 @@ class HeaderImage extends StatelessWidget {
         Positioned(
           top: 40,
           right: 16,
-          child: CircleAvatar(
-            backgroundColor: Colors.black45,
-            child: IconButton(
-              icon: const Icon(Icons.favorite_border, color: Colors.white),
-              onPressed: () {},
-            ),
+          child: Row(
+            children: [
+              CircleAvatar(
+                backgroundColor: Colors.black45,
+                child: IconButton(
+                  icon: const Icon(Icons.share, color: Colors.white),
+                  onPressed: () {},
+                ),
+              ),
+              const SizedBox(width: 8),
+              CircleAvatar(
+                backgroundColor: Colors.black45,
+                child: IconButton(
+                  icon: const Icon(Icons.bookmark_border, color: Colors.white),
+                  onPressed: () {},
+                ),
+              ),
+            ],
           ),
         ),
       ],

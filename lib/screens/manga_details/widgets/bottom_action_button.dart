@@ -1,3 +1,4 @@
+import 'package:bl_verse/screens/rate_work/rate_work_screens.dart';
 import 'package:flutter/material.dart';
 
 class BottomActionButton extends StatelessWidget {
@@ -15,11 +16,16 @@ class BottomActionButton extends StatelessWidget {
             blurRadius: 10,
             color: Colors.black12,
             offset: Offset(0, -2),
-          )
+          ),
         ],
       ),
       child: ElevatedButton(
-        onPressed: () {},
+        onPressed: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => RateWorkScreen()),
+          );
+        },
         style: ElevatedButton.styleFrom(
           backgroundColor: Colors.purple,
           shape: RoundedRectangleBorder(

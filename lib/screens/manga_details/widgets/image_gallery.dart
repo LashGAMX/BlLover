@@ -13,8 +13,10 @@ class ImageGallery extends StatelessWidget {
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: const [
-              Text("Imágenes",
-                  style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+              Text(
+                "Imágenes",
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+              ),
               Text("Ver todo (12)", style: TextStyle(color: Colors.purple)),
             ],
           ),
@@ -28,7 +30,7 @@ class ImageGallery extends StatelessWidget {
             itemCount: 4,
             itemBuilder: (_, index) {
               return Container(
-                width: 120,
+                width: 180,
                 margin: const EdgeInsets.only(right: 12),
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(12),

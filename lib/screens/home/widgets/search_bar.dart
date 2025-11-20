@@ -2,8 +2,15 @@ import 'package:flutter/material.dart';
 
 class AppSearchBar extends StatelessWidget {
   final Function(String)? onChanged;
+  final VoidCallback? onTap;
+  final bool readOnly;
 
-  const AppSearchBar({super.key, this.onChanged});
+  const AppSearchBar({
+    super.key,
+    this.onChanged,
+    this.onTap,
+    this.readOnly = false,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -23,6 +30,8 @@ class AppSearchBar extends StatelessWidget {
           Expanded(
             child: TextField(
               onChanged: onChanged,
+              onTap: onTap,
+              readOnly: readOnly,
               decoration: const InputDecoration(
                 border: InputBorder.none,
                 hintText: "Encuentra un título",

@@ -10,6 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_svg: ^2.2.2
+  syncfusion_flutter_pdfviewer: ^31.2.12
 
 dev_dependencies:
   flutter_test:

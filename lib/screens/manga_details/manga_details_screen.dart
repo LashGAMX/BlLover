@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'widgets/header_image.dart';
 import 'widgets/info_card.dart';
 import 'widgets/image_gallery.dart';
-import 'widgets/chapter_list.dart';
 import 'widgets/bottom_action_button.dart';
 
 class MangaDetailsScreen extends StatelessWidget {
@@ -20,7 +19,6 @@ class MangaDetailsScreen extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-
                 /// Imagen superior
                 HeaderImage(),
 

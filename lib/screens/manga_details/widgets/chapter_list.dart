@@ -1,3 +1,4 @@
+import 'package:bl_verse/screens/read_manwha/read_manwha_screen.dart';
 import 'package:flutter/material.dart';
 
 class ChaptersList extends StatelessWidget {
@@ -13,8 +14,10 @@ class ChaptersList extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: const [
-              Text("Capítulos",
-                  style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+              Text(
+                "Capítulos",
+                style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+              ),
               Text("Ver todos (100)", style: TextStyle(color: Colors.purple)),
             ],
           ),
@@ -23,9 +26,21 @@ class ChaptersList extends StatelessWidget {
           /// Lista dummy
           ...List.generate(3, (i) {
             return ListTile(
-              leading: CircleAvatar(
-                backgroundColor: Colors.grey.shade200,
-                child: Text("${i + 1}"),
+              contentPadding: EdgeInsets.zero,
+              onTap: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => ReadManwhaScreen()),
+                );
+              },
+              leading: ClipRRect(
+                borderRadius: BorderRadius.circular(8),
+                child: Image.asset(
+                  "assets/images/img_demo.png",
+                  width: 50,
+                  height: 50,
+                  fit: BoxFit.cover,
+                ),
               ),
               title: Text("Capítulo ${i + 1}"),
               subtitle: const Text(
@@ -33,9 +48,9 @@ class ChaptersList extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
               ),
-              trailing: const Text("Páginas 12"),
+              trailing: Text("Páginas ${10 + i * 3}"),
             );
-          })
+          }),
         ],
       ),
     );
